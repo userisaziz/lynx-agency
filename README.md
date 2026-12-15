@@ -3,7 +3,7 @@
 Agency landing page for Lynx Services, built on the 8B boat tour template design
 system, with all 25 ready-made designs shown as a browsable showcase.
 
-- **Live site:** see the Vercel deployment for this repo
+- **Live site:** <https://lynx-agency.vercel.app>
 - **Contact:** 7204977240 · magnumpictures2017@gmail.com
 
 ## What is here
@@ -40,6 +40,15 @@ npx serve .
 
 The templates load photos and fonts from CDNs, so they need a network
 connection.
+
+## Deploy
+
+The repo is connected to the Vercel project `lynx-agency`, so a push to `main`
+redeploys. To deploy by hand:
+
+```bash
+vercel --prod
+```
 
 ## Sections
 
