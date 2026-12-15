@@ -8,16 +8,24 @@ system, with all 25 ready-made designs shown as a browsable showcase.
 
 ## What is here
 
+A Vite + React + TypeScript app.
+
 ```
-index.html        the landing page: one file, inline CSS and scripts, no build step
-previews/         25 screenshots (1280×800) used as showcase thumbnails
-templates/        the 25 unmodified 8B templates, one folder each
-LICENSE           MIT, with the 8B copyright notice kept
-CREDITS.md        templates, fonts, photos
-vercel.json       static deploy, no framework
+index.html            Vite entry: head, fonts, motion gate, #root
+src/main.tsx          React root
+src/App.tsx           section order
+src/components/       one file per section, plus Arrow, ArrowLink, Button
+src/data/             templates, services, industries, included, faq, contact
+src/motion/           the scroll and reveal kit, ported from the template
+src/styles/           the template CSS, one file per section and scene
+public/previews/      25 screenshots (1280×800) used as showcase thumbnails
+public/templates/     the 25 unmodified 8B templates, one folder each
+LICENSE               MIT, with the 8B copyright notice kept
+CREDITS.md            templates, fonts, photos
+vercel.json           Vite preset
 ```
 
-The 25 designs in `templates/` are:
+The 25 designs in `public/templates/` are:
 
 accountant, accounting-firm, app-landing-page, architecture, bike-rental,
 birth-center, boat-tour, boutique-hotel, car-detailing, cheese-shop,
@@ -27,19 +35,20 @@ korean-restaurant, law-firm, modeling-agency, mortgage-broker,
 motion-design-studio, repair-shop.
 
 Each folder holds `index.html`, `index.gsap.html` (the GSAP build of the same
-page), its `LICENSE`, and `CREDITS.md` where the original shipped one.
+page), its `LICENSE`, and `CREDITS.md` where the original shipped one. They are
+served as static files at `/templates/<slug>/index.html`.
 
 ## Run it locally
 
-No build step and no dependencies. Open `index.html` in a browser, or serve the
-folder:
-
 ```bash
-npx serve .
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # type-check, then build to dist/
+npm run preview  # serve dist/ on http://localhost:4173
 ```
 
-The templates load photos and fonts from CDNs, so they need a network
-connection.
+The page and the templates load photos and fonts from CDNs, so they need a
+network connection.
 
 ## Deploy
 
@@ -65,18 +74,20 @@ vercel --prod
 
 ## Editing
 
-Colours and type are variables in the `:root` block (`data-8b-part="tokens"`) at
-the top of `index.html`. Orange (`--color-5`) is the only accent and is kept for
-hover fills and focus outlines.
+Copy lives in `src/data/`: the showcase cards in `templates.ts`, the three
+services in `services.ts`, the phone number and email in `contact.ts`.
 
-To add or remove a design from the showcase, edit the `<article class="tpl">`
-cards in `#templates` and set `data-category` to one of the filter values. The
-count label and the filters update themselves.
+Colours and type are variables in `src/styles/tokens.css`. Orange
+(`--color-5`) is the only accent and is kept for hover fills and focus outlines.
+
+To add or remove a design from the showcase, add an entry to `templates` in
+`src/data/templates.ts` and drop its screenshot in `public/previews/`. The
+count label, the filters and the cards all read from that array.
 
 ## Before going live
 
-- The three service descriptions in `#services` were written from the brief
-  ("agency + template library") and are not confirmed copy. Read them and
+- The three service descriptions in `src/data/services.ts` were written from the
+  brief ("agency + template library") and are not confirmed copy. Read them and
   change what does not match what you sell.
 - The FAQ answers state that pricing is quoted per build and that the client
   owns the site. Confirm both.
@@ -90,5 +101,5 @@ count label and the filters update themselves.
 
 MIT. The page is derived from the 8B boat tour template, Copyright (c) 2026 8B
 (<https://8b.com>); that notice is kept in `LICENSE`, in the header comment of
-`index.html` and in the footer. Each folder in `templates/` carries its own
-licence file.
+`index.html` and in the footer. Each folder in `public/templates/` carries its
+own licence file.

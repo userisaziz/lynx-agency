@@ -2,11 +2,11 @@
 
 ## Templates
 
-The landing page (`index.html`) is built on the **boat tour website template** by
+The landing page (`src/`) is built on the **boat tour website template** by
 [8B](https://8b.com), MIT licensed. Source:
 <https://github.com/8bsite/boat-tour-website-template>.
 
-The 25 designs in `templates/` are the unmodified 8B templates, each with its own
+The 25 designs in `public/templates/` are the unmodified 8B templates, each with its own
 `LICENSE` and, where the original shipped one, `CREDITS.md`. Each folder keeps its
 own copyright notice and credits; read the file inside the folder you use.
 
@@ -17,13 +17,13 @@ License 1.1. Loaded at runtime from `fonts.gstatic.com`; not bundled in this rep
 
 ## Photos
 
-The 22 photographs in `index.html` come from the boat tour template and are used
-under the [Unsplash License](https://unsplash.com/license). The boat tour
+The 22 photographs on the landing page come from the boat tour template and are
+used under the [Unsplash License](https://unsplash.com/license). The boat tour
 template ships no `CREDITS.md`, so the per-photo photographer names are not
 recorded in the source. Each image is listed below by its Unsplash ID so it can
-be traced: the same ID appears in the `images.unsplash.com/photo-<id>` URL in
-`index.html`. Search Unsplash for the image to find its photographer and add the
-name here if you want full attribution.
+be traced: the same ID appears in the `images.unsplash.com/photo-<id>` URL in the
+component that uses it. Search Unsplash for the image to find its photographer
+and add the name here if you want full attribution.
 
 | Section | Unsplash photo ID |
 | --- | --- |
@@ -52,7 +52,7 @@ name here if you want full attribution.
 
 ## Preview images
 
-`previews/*.jpg` are 1280×800 screenshots of each template rendered in headless
+`public/previews/*.jpg` are 1280×800 screenshots of each template rendered in headless
 Chromium. They are screenshots of the 8B templates and carry the same licence as
 the templates themselves.
 
