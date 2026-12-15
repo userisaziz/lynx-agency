@@ -3,7 +3,7 @@
 Agency landing page for Lynx Services, built on the 8B boat tour template design
 system, with all 25 ready-made designs shown as a browsable showcase.
 
-- **Live site:** <https://lynx-agency.vercel.app>
+- **Live site:** <https://lynx-agency-phi.vercel.app>
 - **Contact:** 7204977240 · magnumpictures2017@gmail.com
 
 ## What is here
