@@ -1,0 +1,5 @@
+@layer scenes {
+[data-8b-live] #opening .op__drift { animation: opening-drift 9s ease-in-out infinite alternate; }
+[data-8b-live] #opening.is-away .op__drift { animation-play-state: paused; }
+@keyframes opening-drift { from { transform: translateX(-3.2%); } to { transform: translateX(3.2%); } }
+}

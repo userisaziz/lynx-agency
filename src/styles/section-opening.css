@@ -1,0 +1,64 @@
+@layer sections {
+  #opening { position: relative; }
+  #opening .op__frame {
+    position: relative; margin: var(--space-1); border-radius: var(--radius-1); overflow: clip;
+    background: var(--color-3); color: var(--color-4);
+  }
+  #opening .op__stage { position: sticky; top: 0; z-index: 0; height: 100svh; margin-bottom: -100svh; overflow: hidden; }
+  #opening .op__photo, #opening .op__intro, #opening .op__zoom, #opening .op__shade, #opening .op__deep { position: absolute; inset: 0; }
+  #opening .op__zoom { transform: scale(1.24); transform-origin: 62% 58%; }
+  #opening .op__drift { position: absolute; inset: 0 -4%; }
+  #opening .op__drift img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+  #opening .op__shade {
+    background: linear-gradient(180deg,
+      color-mix(in oklab, var(--color-3) 55%, transparent) 0%,
+      color-mix(in oklab, var(--color-3) 10%, transparent) 30%,
+      color-mix(in oklab, var(--color-3) 15%, transparent) 55%,
+      color-mix(in oklab, var(--color-3) 70%, transparent) 100%);
+  }
+  #opening .op__deep { background: var(--color-3); opacity: 0; }
+
+  #opening .op__second {
+    position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: center;
+    min-height: 100svh; padding: 120px clamp(22px, 7vw, 112px) 56px;
+    background: linear-gradient(180deg, transparent 0%, color-mix(in oklab, var(--color-3) 50%, transparent) 30%, color-mix(in oklab, var(--color-3) 62%, transparent) 100%);
+  }
+  #opening .op__statement { max-width: 21em; }
+  #opening .op__chip {
+    display: inline-block; width: 2.3em; height: 0.92em; margin: 0 0.06em; vertical-align: -0.08em; overflow: hidden;
+    border-radius: var(--radius-3); clip-path: inset(0% 0% 0% 0% round 999px); background: var(--color-8);
+  }
+  #opening .op__chip img { width: 100%; height: 100%; object-fit: cover; }
+  #opening .op__keep { white-space: nowrap; }
+  #opening .op__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 24px; margin-top: 32px; }
+  #opening .op__second .op__actions { justify-content: flex-start; margin-top: clamp(28px, 4svh, 40px); }
+  #opening .op__facts {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 18px 48px; margin-top: clamp(32px, 6svh, 64px);
+    padding-top: 26px; border-top: 1px solid color-mix(in oklab, var(--color-4) 24%, transparent);
+  }
+  #opening .op__stat { display: flex; align-items: baseline; gap: 10px; }
+  #opening .op__stat .m-text-4 { color: var(--color-4); }
+  #opening .op__facts .m-text { max-width: 26em; }
+  #opening .op__facts .m-link { margin-left: auto; }
+  #opening :focus-visible { outline-color: var(--color-5); }
+
+  @media (max-width: 700px) {
+    #opening .op__second { padding: 96px 22px 40px; }
+    #opening .op__facts { gap: 18px 28px; }
+    #opening .op__facts .m-link { margin-left: 0; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    #opening .op__intro { animation: op-settle 1.1s cubic-bezier(.2,.7,.2,1) backwards; }
+    #opening .op__statement { animation: op-up .9s .1s cubic-bezier(.2, .7, .2, 1) backwards; }
+    #opening .op__chip { animation: rw-chip .7s cubic-bezier(.3, .7, .2, 1) backwards; }
+    #opening .op__chip--1 { animation-delay: .7s; }
+    #opening .op__chip--2 { animation-delay: .8s; }
+    #opening .op__chip--3 { animation-delay: .9s; }
+    #opening .op__actions { animation: op-up .8s .3s cubic-bezier(.2,.7,.2,1) backwards; }
+    #opening .op__facts { animation: op-up .8s .4s cubic-bezier(.2,.7,.2,1) backwards; }
+  }
+  @keyframes op-settle { from { transform: scale(1.07); } }
+  @keyframes op-up { from { transform: translateY(36px); opacity: 0; } }
+  @keyframes rw-chip { from { clip-path: inset(0% 50% 0% 50% round 999px); } }
+}

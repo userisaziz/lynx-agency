@@ -1,0 +1,18 @@
+@layer tokens {
+:root {
+  --color-1: #eef0f2;
+  --color-2: #0c0d10;
+  --color-3: #070a0f;
+  --color-4: #ffffff;
+  --color-5: #ff8a1f;
+  --color-6: #545a63;
+  --color-7: #a1a8b2;
+  --color-8: #11161e;
+  --font-1: "National Park", "National Park Fallback", Arial, sans-serif;
+  --radius-1: 22px;
+  --radius-2: 14px;
+  --radius-3: 999px;
+  --space-1: 8px;
+  --shadow-1: 0 30px 60px -24px color-mix(in oklab, var(--color-3) 80%, transparent);
+}
+}

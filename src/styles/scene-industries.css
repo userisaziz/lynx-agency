@@ -1,0 +1,11 @@
+@layer scenes {
+[data-8b-live] #industries { padding: 0; view-timeline: --ind-room block; view-timeline-inset: 0; }
+[data-8b-live] #industries::after { content: ''; display: block; height: calc(1.15 * var(--ind-distance, 0px)); }
+[data-8b-live] #industries .ind__hold { position: sticky; top: 0; overflow: clip; padding-top: clamp(64px, 9svh, 96px); padding-bottom: clamp(40px, 6svh, 72px); }
+[data-8b-live] #industries .ind__track { display: flex; width: max-content; gap: clamp(16px, 2.2vw, 32px); padding: 3svh clamp(20px, 6vw, 96px); animation-name: ind-track-travel; animation-timeline: --ind-room; animation-range: cover 100vh cover calc(100vh + max(1px, 1.15 * var(--ind-distance, 0px))); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #industries .ind { flex: none; width: clamp(240px, min(30vw, 44svh), 400px); }
+@media (max-width: 760px) {
+  [data-8b-live] #industries .ind { width: min(74vw, 44svh); }
+}
+@keyframes ind-track-travel { 0% { translate: 0px 0px; } 100% { translate: calc(-1 * var(--ind-distance, 0px)) 0px; } }
+}

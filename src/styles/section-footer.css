@@ -1,0 +1,29 @@
+@layer sections {
+  #footer { padding: 0 0 var(--space-1); }
+  #footer .footer__panel { padding: 0 clamp(18px, 4.4vw, 64px); border-radius: 0 0 var(--radius-1) var(--radius-1); }
+  #footer :focus-visible { outline-color: var(--color-5); }
+  #footer .footer__top {
+    display: grid; grid-template-columns: minmax(0, 1.2fr) repeat(3, minmax(0, 0.6fr)); gap: 32px;
+    padding: 40px 0 56px; border-top: 1px solid color-mix(in oklab, var(--color-4) 14%, transparent);
+  }
+  #footer .footer__small { color: var(--color-7); max-width: 22em; }
+  #footer .footer__col { display: grid; gap: 14px; align-content: start; }
+  #footer .footer__col .m-text-5 { color: var(--color-7); }
+  #footer .footer__col ul { display: grid; gap: 10px; justify-items: start; }
+  #footer .footer__col .m-link { font-size: 15px; background-size: 0% 1px; }
+  @media (hover: hover) { #footer .footer__col .m-link:hover { animation: none; background-size: 100% 1px; transition: background-size .5s cubic-bezier(.3,.7,.2,1); } }
+  #footer .footer__mark {
+    display: block; padding: 0.1em 0 0.12em; color: color-mix(in oklab, var(--color-4) 42%, var(--color-3));
+    font-size: min(24vw, calc((100vw - 2 * var(--space-1) - 2 * clamp(18px, 4.4vw, 64px)) / (var(--len) * 0.69)));
+    line-height: 0.9; white-space: nowrap; text-align: center; margin-right: -0.16em;
+  }
+  #footer .footer__legal {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px;
+    padding: 24px 0 32px; border-top: 1px solid color-mix(in oklab, var(--color-4) 14%, transparent); color: var(--color-7);
+  }
+  #footer .footer__legal .m-link { font-size: 14px; }
+  @media (max-width: 860px) {
+    #footer .footer__top { grid-template-columns: 1fr 1fr; }
+    #footer .footer__brand { grid-column: 1 / -1; }
+  }
+}

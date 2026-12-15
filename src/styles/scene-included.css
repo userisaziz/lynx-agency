@@ -1,0 +1,14 @@
+@layer scenes {
+[data-8b-live] #included .inc__room { view-timeline: --inc-room block; view-timeline-inset: 0; }
+[data-8b-live] #included .inc__room::after { content: ''; display: block; height: 95vh; }
+[data-8b-live] #included .inc__stage { position: sticky; top: calc(50vh - var(--inc-stage-h, 0px) / 2); }
+[data-8b-live] #included .inc__window, [data-8b-live] #included .inc__window img, [data-8b-live] #included .inc__line { animation-timeline: --inc-room; animation-range: cover calc(50vh + var(--inc-stage-h, 0px) / 2) cover calc(145vh + var(--inc-stage-h, 0px) / 2); animation-timing-function: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); animation-fill-mode: both; }
+[data-8b-live] #included .inc__window { animation-name: inc-window-open; }
+[data-8b-live] #included .inc__window img { animation-name: inc-picture-settle; animation-timing-function: linear(0, 0.0494, 0.0975, 0.1444, 0.19, 0.2344, 0.2775, 0.3194, 0.36, 0.3994, 0.4375, 0.4744, 0.51, 0.5444, 0.5775, 0.6094, 0.64, 0.6694, 0.6975, 0.7244, 0.75, 0.7744, 0.7975, 0.8194, 0.84, 0.8594, 0.8775, 0.8944, 0.91, 0.9244, 0.9375, 0.9494, 0.96, 0.9694, 0.9775, 0.9844, 0.99, 0.9944, 0.9975, 0.9994, 1); }
+[data-8b-live] #included .inc__line--a { animation-name: inc-line-a; }
+[data-8b-live] #included .inc__line--b { animation-name: inc-line-b; }
+@keyframes inc-window-open { 0% { clip-path: inset(var(--inc-chip-y, 0px) var(--inc-chip-x, 0px) var(--inc-chip-y, 0px) var(--inc-chip-x, 0px) round 999px); } 100% { clip-path: inset(0px 0px 0px 0px round 14px); } }
+@keyframes inc-picture-settle { 0% { scale: 1.6; } 100% { scale: 1; } }
+@keyframes inc-line-a { 0% { translate: var(--inc-a-x, 0px) var(--inc-chip-y, 0px); } 100% { translate: 0px 0px; } }
+@keyframes inc-line-b { 0% { translate: var(--inc-b-x, 0px) calc(-1 * var(--inc-chip-y, 0px)); } 100% { translate: 0px 0px; } }
+}

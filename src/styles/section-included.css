@@ -1,0 +1,23 @@
+@layer sections {
+  #included { padding: var(--space-1) 0; }
+  #included .inc__panel { padding: clamp(64px, 8vw, 112px) clamp(18px, 4.4vw, 64px); }
+  #included .inc__stage { display: flex; align-items: center; min-height: calc(100svh - 2 * var(--space-1)); }
+  #included .inc__title { display: flex; flex-direction: column; width: 100%; font-size: clamp(42px, 6.6vw, 100px); }
+  #included .inc__line { display: block; }
+  #included .inc__line--b { align-self: flex-end; text-align: right; }
+  #included .inc__window {
+    display: block; width: 100%; height: clamp(240px, 50svh, 560px); margin: 0.12em 0;
+    clip-path: inset(0px 0px 0px 0px round 14px);
+  }
+  #included .inc__notes {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px clamp(20px, 2.6vw, 40px);
+    margin-top: clamp(40px, 5vw, 72px); padding-top: 28px; border-top: 1px solid color-mix(in oklab, var(--color-4) 16%, transparent);
+  }
+  #included .inc__notes li { display: grid; gap: 10px; align-content: start; }
+  #included .inc__notes .m-text-7 { color: var(--color-7); }
+  @media (max-width: 900px) { #included .inc__notes { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) {
+    #included .inc__notes { grid-template-columns: 1fr; }
+    #included .inc__window { height: clamp(220px, 46svh, 420px); }
+  }
+}

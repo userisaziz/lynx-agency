@@ -1,0 +1,10 @@
+@layer scenes {
+[data-8b-live] #contact { view-timeline: --contact-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #contact .contact__swing--a, [data-8b-live] #contact .contact__swing--b { animation-timeline: --contact-t1; animation-range: cover 0% cover 70vh; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes contact-div-contact-swing-translate { 0% { translate: calc(-1 * min(120px, 8vw)) 120px; } 100% { translate: 0px 0px; } }
+@keyframes contact-div-contact-swing-rotate { 0% { rotate: -22deg; } 100% { rotate: 0deg; } }
+@keyframes contact-div-contact-swing-translate-2 { 0% { translate: min(120px, 8vw) 220px; } 100% { translate: 0px 0px; } }
+@keyframes contact-div-contact-swing-rotate-2 { 0% { rotate: 24deg; } 100% { rotate: 0deg; } }
+[data-8b-live] #contact .contact__swing--a { animation-name: contact-div-contact-swing-translate, contact-div-contact-swing-rotate; }
+[data-8b-live] #contact .contact__swing--b { animation-name: contact-div-contact-swing-translate-2, contact-div-contact-swing-rotate-2; }
+}

@@ -1,0 +1,228 @@
+export interface Template {
+  slug: string;
+  name: string;
+  category: string;
+  categoryLabel: string;
+  description: string;
+  shotAlt: string;
+}
+
+export interface Filter {
+  id: string;
+  label: string;
+}
+
+export const filters: Filter[] = [
+  { id: "all", label: "All" },
+  { id: "professional", label: "Professional services" },
+  { id: "food", label: "Food & drink" },
+  { id: "retail", label: "Retail & trade" },
+  { id: "property", label: "Property & build" },
+  { id: "travel", label: "Travel & events" },
+  { id: "health", label: "Health & education" },
+  { id: "creative", label: "Creative & fashion" },
+  { id: "tech", label: "Technology" },
+];
+
+export const templates: Template[] = [
+  {
+    slug: "accountant",
+    name: "Accountant",
+    category: "professional",
+    categoryLabel: "Professional services",
+    description: "Small accountancy practice site that reads like an annual report.",
+    shotAlt: "Screenshot of the accountant template: huge tightly set headings on a flat colour slab",
+  },
+  {
+    slug: "accounting-firm",
+    name: "Accounting firm",
+    category: "professional",
+    categoryLabel: "Professional services",
+    description: "Black, white and grey with one red accent, set on a vertical hairline rule.",
+    shotAlt: "Screenshot of the accounting firm template: type hung on a vertical hairline rule",
+  },
+  {
+    slug: "app-landing-page",
+    name: "App landing page",
+    category: "tech",
+    categoryLabel: "Technology",
+    description: "Landing page for a mobile app or SaaS product, on warm paper and navy.",
+    shotAlt: "Screenshot of the app landing page template on warm paper and navy",
+  },
+  {
+    slug: "architecture",
+    name: "Architecture",
+    category: "property",
+    categoryLabel: "Property & build",
+    description: "Pale sky ground with flat colour blocks stepped like facades.",
+    shotAlt: "Screenshot of the architecture template: colour blocks stepped like facades",
+  },
+  {
+    slug: "bike-rental",
+    name: "Bike rental",
+    category: "retail",
+    categoryLabel: "Retail & trade",
+    description: "E-bike and bike hire in near black with one acid-lime accent.",
+    shotAlt: "Screenshot of the bike rental template in near black with an acid-lime accent",
+  },
+  {
+    slug: "birth-center",
+    name: "Birth centre",
+    category: "health",
+    categoryLabel: "Health & education",
+    description: "Soft serif type on rounded blush and coral tiles for a midwife-led practice.",
+    shotAlt: "Screenshot of the birth centre template: soft serif type on rounded blush and coral tiles",
+  },
+  {
+    slug: "boat-tour",
+    name: "Boat tour",
+    category: "travel",
+    categoryLabel: "Travel & events",
+    description: "Photo-led harbour trips and charter, on pale grey with dark rounded panels.",
+    shotAlt: "Screenshot of the boat tour template: a harbour photograph behind a large statement",
+  },
+  {
+    slug: "boutique-hotel",
+    name: "Boutique hotel",
+    category: "travel",
+    categoryLabel: "Travel & events",
+    description: "Warm off-white and terracotta, with photos that open from small windows.",
+    shotAlt: "Screenshot of the boutique hotel template in warm off-white and terracotta",
+  },
+  {
+    slug: "car-detailing",
+    name: "Car detailing",
+    category: "retail",
+    categoryLabel: "Retail & trade",
+    description: "Near-black detailing studio site with a very wide light wordmark.",
+    shotAlt: "Screenshot of the car detailing template: a very wide light wordmark on near black",
+  },
+  {
+    slug: "cheese-shop",
+    name: "Cheese shop",
+    category: "food",
+    categoryLabel: "Food & drink",
+    description: "Light grey and black with hairline rules and pill buttons.",
+    shotAlt: "Screenshot of the cheese shop template in light grey and black with hairline rules",
+  },
+  {
+    slug: "coding-school",
+    name: "Coding school",
+    category: "health",
+    categoryLabel: "Health & education",
+    description: "Flat orange, plum and ice colour planes for a part-time coding school.",
+    shotAlt: "Screenshot of the coding school template built from flat orange and plum colour planes",
+  },
+  {
+    slug: "construction-company",
+    name: "Construction company",
+    category: "property",
+    categoryLabel: "Property & build",
+    description: "Black, white and grey with red measuring marks and numbered chapters.",
+    shotAlt: "Screenshot of the construction company template with red measuring marks and numbered chapters",
+  },
+  {
+    slug: "creative-agency",
+    name: "Creative agency",
+    category: "creative",
+    categoryLabel: "Creative & fashion",
+    description: "Hairline grid, extra-wide light capitals and offset black echoes.",
+    shotAlt: "Screenshot of the creative agency template: a hairline grid with extra-wide light capitals",
+  },
+  {
+    slug: "design-studio",
+    name: "Design studio",
+    category: "creative",
+    categoryLabel: "Creative & fashion",
+    description: "Black, white and one violet, with giant headlines ending in a round dot.",
+    shotAlt: "Screenshot of the design studio template: giant headlines ending in a round dot",
+  },
+  {
+    slug: "electric-scooter",
+    name: "Electric scooter",
+    category: "retail",
+    categoryLabel: "Retail & trade",
+    description: "Pale grey and near-black panels with notched corners and one red accent.",
+    shotAlt: "Screenshot of the electric scooter template with notched corners and one red accent",
+  },
+  {
+    slug: "event",
+    name: "Festival",
+    category: "travel",
+    categoryLabel: "Travel & events",
+    description: "Crimson and near-black slides under huge capitals with a pink heat sweep.",
+    shotAlt: "Screenshot of the festival template: crimson slides under huge uppercase capitals",
+  },
+  {
+    slug: "fashion-brand",
+    name: "Fashion brand",
+    category: "creative",
+    categoryLabel: "Creative & fashion",
+    description: "White and ink with five season colour bands and a giant two-line title.",
+    shotAlt: "Screenshot of the fashion brand template with season colour bands and a giant two-line title",
+  },
+  {
+    slug: "film-festival",
+    name: "Film festival",
+    category: "creative",
+    categoryLabel: "Creative & fashion",
+    description: "Pure black short film festival site with one ember orange accent.",
+    shotAlt: "Screenshot of the film festival template: pure black with one ember orange accent",
+  },
+  {
+    slug: "hardware-store",
+    name: "Hardware store",
+    category: "retail",
+    categoryLabel: "Retail & trade",
+    description: "Pale paper, round pills and dark department panels for an independent shop.",
+    shotAlt: "Screenshot of the hardware store template: pale paper, round pills and dark department panels",
+  },
+  {
+    slug: "korean-restaurant",
+    name: "Korean barbecue",
+    category: "food",
+    categoryLabel: "Food & drink",
+    description: "White and charcoal grounds with one hot red that marks the heat.",
+    shotAlt: "Screenshot of the Korean barbecue template: white and charcoal grounds with one hot red",
+  },
+  {
+    slug: "law-firm",
+    name: "Law firm",
+    category: "professional",
+    categoryLabel: "Professional services",
+    description: "Greyscale photos on pale fog, with serif promises and fee bars.",
+    shotAlt: "Screenshot of the law firm template: greyscale photos on pale fog with serif promises",
+  },
+  {
+    slug: "modeling-agency",
+    name: "Modelling agency",
+    category: "creative",
+    categoryLabel: "Creative & fashion",
+    description: "Light grey and black with a single scout-yellow, plus a casting board.",
+    shotAlt: "Screenshot of the modelling agency template in light grey and black with a scout-yellow accent",
+  },
+  {
+    slug: "mortgage-broker",
+    name: "Mortgage broker",
+    category: "professional",
+    categoryLabel: "Professional services",
+    description: "White and zinc with an amber glow, a held photo frame and a rate timeline.",
+    shotAlt: "Screenshot of the mortgage broker template in white and zinc with an amber glow",
+  },
+  {
+    slug: "motion-design-studio",
+    name: "Motion design studio",
+    category: "creative",
+    categoryLabel: "Creative & fashion",
+    description: "Cool grey and black with one hot orange accent and type that stretches.",
+    shotAlt: "Screenshot of the motion design studio template in cool grey and black with a hot orange accent",
+  },
+  {
+    slug: "repair-shop",
+    name: "Repair shop",
+    category: "retail",
+    categoryLabel: "Retail & trade",
+    description: "Grained near-black and off-white with one electric blue.",
+    shotAlt: "Screenshot of the repair shop template in grained near-black with one electric blue",
+  },
+];

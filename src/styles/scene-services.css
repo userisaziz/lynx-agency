@@ -1,0 +1,29 @@
+@layer scenes {
+[data-8b-live] #services .svc__rows > .svc { view-timeline: --svc-item block; view-timeline-inset: 0; }
+[data-8b-live] #services .svc__rows > .svc > .svc__card, [data-8b-live] #services .svc__rows > .svc > figure:nth-of-type(-n+2), [data-8b-live] #services .svc__rows > .svc > figure:nth-of-type(-n+2) > img { animation-timeline: --svc-item; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #services .svc__rows > article:nth-of-type(1) > figure:nth-of-type(-n+2) > img { animation-name: svc-figure-photo-img-translate; }
+[data-8b-live] #services .svc--flip > figure:nth-of-type(-n+2) > img { animation-name: svc-figure-photo-img-translate-3; }
+[data-8b-live] #services .svc__rows > article:nth-of-type(3) > figure:nth-of-type(-n+2) > img { animation-name: svc-figure-photo-img-translate; }
+@keyframes svc-div-card-translate-d { 0% { translate: var(--svc-div-card-translate-from, -94%) 0px; } 100% { translate: 0px 0px; } }
+@keyframes svc-div-card-translate-m { 0% { translate: var(--svc-div-card-translate-from-m, -52%) 0px; } 100% { translate: 0px 0px; } }
+@keyframes svc-figure-photo-translate-d { 0% { translate: var(--svc-figure-photo-translate-from, -67%) 0px; } 100% { translate: 0px 0px; } }
+@keyframes svc-figure-photo-translate-m { 0% { translate: var(--svc-figure-photo-translate-from-m, -38%) 0px; } 100% { translate: 0px 0px; } }
+@keyframes svc-figure-photo-img-translate { 0% { translate: 6% 0px; } 100% { translate: 0px 0px; } }
+@keyframes svc-figure-photo-translate-2-d { 0% { translate: var(--svc-figure-photo-translate-2-from, -40%) 0px; } 100% { translate: 0px 0px; } }
+@keyframes svc-figure-photo-translate-2-m { 0% { translate: var(--svc-figure-photo-translate-2-from-m, -24%) 0px; } 100% { translate: 0px 0px; } }
+@keyframes svc-figure-photo-img-translate-3 { 0% { translate: -6% 0px; } 100% { translate: 0px 0px; } }
+@media (min-width: 761px) {
+  [data-8b-live] #services .svc__rows > .svc > .svc__card { animation-name: svc-div-card-translate-d; animation-range: cover 0% cover calc(50% - 5vh); }
+  [data-8b-live] #services .svc__rows > .svc > figure:nth-of-type(1) { animation-name: svc-figure-photo-translate-d; animation-range: cover 0% cover calc(50% - 5vh); }
+  [data-8b-live] #services .svc__rows > .svc > figure:nth-of-type(1) > img { animation-range: cover 0% cover calc(50% - 5vh); }
+  [data-8b-live] #services .svc__rows > .svc > figure:nth-of-type(2) { animation-name: svc-figure-photo-translate-2-d; animation-range: cover 0% cover calc(50% - 5vh); }
+  [data-8b-live] #services .svc__rows > .svc > figure:nth-of-type(2) > img { animation-range: cover 0% cover calc(50% - 5vh); }
+}
+@media (max-width: 760px) {
+  [data-8b-live] #services .svc__rows > .svc > .svc__card { animation-name: svc-div-card-translate-m; animation-range: cover 0% cover 70vh; }
+  [data-8b-live] #services .svc__rows > .svc > figure:nth-of-type(1) { animation-name: svc-figure-photo-translate-m; animation-range: cover 0% cover 70vh; }
+  [data-8b-live] #services .svc__rows > .svc > figure:nth-of-type(1) > img { animation-range: cover 0% cover 70vh; }
+  [data-8b-live] #services .svc__rows > .svc > figure:nth-of-type(2) { animation-name: svc-figure-photo-translate-2-m; animation-range: cover 0% cover 70vh; }
+  [data-8b-live] #services .svc__rows > .svc > figure:nth-of-type(2) > img { animation-range: cover 0% cover 70vh; }
+}
+}

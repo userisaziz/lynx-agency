@@ -1,0 +1,7 @@
+@layer layout {
+  .u-panel {
+    margin: 0 var(--space-1); border-radius: var(--radius-1); overflow: clip;
+    background: var(--color-3); color: var(--color-4);
+  }
+  .u-drift img { height: 112%; }
+}
